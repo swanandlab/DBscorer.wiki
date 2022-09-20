@@ -13,7 +13,9 @@ Tested on Windows 10.
 2. Click the DBscorerV2 app to launch the GUI. (Recommended)
 
 **Using DBscorerV2**
+
 _Demo Video_
+
 1. Notes on Video Acquisition
 2. Notes on Video Conversion
 3. Notes on Threshold  Determination
