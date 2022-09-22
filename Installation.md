@@ -2,7 +2,6 @@
 
 2. Click the DBscorerV2 app to launch the GUI. (Recommended)
 
-**Using DBscorerV2**
 
 _Demo Installation_
 
