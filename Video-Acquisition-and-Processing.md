@@ -1,4 +1,4 @@
-**Video acquisition** 
+**Video Acquisition** 
 
 1. This can be done by using a webcam or an mobile camera mounted on a tripod which is placed at a _constant distance_ from the animal for all recording sessions. 
 
@@ -6,7 +6,7 @@
 
 3. Set the camera at the level of animal during recording. 
 
-**Video Processing** 
+**Video Pre-Processing** 
 
 This easily can be done using ffmpeg software.
  
