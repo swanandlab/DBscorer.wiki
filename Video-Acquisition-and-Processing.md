@@ -5,3 +5,9 @@
 2. Place the bat file, ffmpeg.exe and videos in the same folder.
 3. Create a subfolder named Converted Videos.
 4. Click the bat file to start conversion.
+
+
+**Validation**
+
+![alt text](https://github.com/swanandlab/DBscorer/blob/main/FST%20Correlation%20Plot.jpg?raw=true)
+
