@@ -1,6 +1,4 @@
-Welcome to the **DBscorer** wiki!
-
-* Getting Started
+Welcome to the **DBscorerV2**
 
 1. Installation
 
