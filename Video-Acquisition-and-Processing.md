@@ -8,12 +8,12 @@
 
 **Video Pre-Processing** 
 
-This easily can be done using [ffmpeg](https://www.gyan.dev/ffmpeg/builds/) software.
+This can be easily done using [ffmpeg](https://www.gyan.dev/ffmpeg/builds/) software.
  
-1. Create a folder and name it "Videos".
+1. Create a folder and name it "_Videos_".
 
-2. Place the bat file, ffmpeg.exe and videos in the same folder.
+2. Place the bat file, ffmpeg.exe and all videos in the same folder.
 
-3. Create a subfolder and name it "Converted Videos".
+3. Create a subfolder in "_Videos_" and name it "_Converted Videos_".
 
-4. Click the bat file to start conversion.
+4. Double click the "_Convert.bat_" file to start conversion. 
