@@ -1,1 +1,0 @@
-First we need to determine threshold for mobility using 3-4 different videos (all 4 mice in demo video if all the other videos are recorded in the same way). After which you can run for all animals and compile the data.  See the demo videos.
