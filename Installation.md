@@ -23,8 +23,5 @@ _Demo Video_
 
 [FST Sample Video](https://github.com/swanandlab/DBscorer/blob/main/FST%20SAMPLE%20VIDEO.mp4)
 
-1. Video Acquisition
-2. Video Conversion
-3. Threshold  Determination
-4. Data Compilation
+
 
