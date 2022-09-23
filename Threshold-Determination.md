@@ -1,0 +1,1 @@
+To determine optimum threshold, manually score 3-4 animal as shown in demo video (2 min length 4-6th minute of test). Use the "Get Threshold" button to obtain optimal threshold for the given set of videos (assuming all the videos are similarly recorded).
