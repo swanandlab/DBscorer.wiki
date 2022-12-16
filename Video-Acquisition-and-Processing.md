@@ -10,10 +10,10 @@
 
 This can be easily done using [ffmpeg](https://www.gyan.dev/ffmpeg/builds/) software.
  
-1. Create a folder and name it "_Videos_".
+1. Create a folder and name it "_Convert_".
 
-2. Place the bat file, ffmpeg.exe and all videos in the same folder.
+2. Place the convert.bat file, ffmpeg.exe and all videos in the same folder.
 
-3. Create a subfolder in "_Videos_" and name it "_Converted Videos_".
+3. Create a subfolder in "_Convert_" and name it "_Output_".
 
 4. Double click the "_Convert.bat_" file to start conversion. 
