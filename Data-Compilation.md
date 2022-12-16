@@ -1,1 +1,1 @@
-Once you are done with processing all videos, you can compile your data by specifying inputs in the DBscorerV2. See the demo video here.
+Once you are done with processing all videos, you can compile your data by specifying inputs in the DBscorerV2. See the demo video.
